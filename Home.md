@@ -35,7 +35,8 @@
 ![image](https://user-images.githubusercontent.com/120199775/207249105-d1485edb-cdf6-4146-aa9a-ae2946b432be.png) ![image](https://user-images.githubusercontent.com/120199775/207249028-c610bc3b-64ad-4f4b-b172-18f8a44db451.png) ![image](https://user-images.githubusercontent.com/120199775/207249156-32a7d5f3-e399-4650-8331-b4fc595a4122.png)
 
 
-## 0.2 ゲーム内パラメータ
+## 0.2 ゲームタイル（土地）
+ゲーム内のタイルの仕様．
 
 ## 0.3ゲームユニット
 ゲーム内で表示されるユニットの仕様.
@@ -61,7 +62,7 @@
 
 ### 0.3.4 家(house)
 ![image](https://user-images.githubusercontent.com/120199775/207271524-9a3a8a93-edc1-4009-9d26-3002f6b13367.png)
-**ユニット名**：家  
+**ユニット名**：家    
 **数値**: 発生時の耐久値[20], 体力上限[20], 発展ポイント[4]  
 * 耐久値が5秒に1ポイントずつ減少していく．
 * 体力が10以下になり，家(house)の周り8タイルに木(tree)があると，木(tree)を1つ消し耐久値を5回復する．
