@@ -8,10 +8,23 @@
 ![image](https://user-images.githubusercontent.com/120199775/207228100-e70b019e-e8e6-443f-89ea-d411daa475e4.png) 
 ![image](https://user-images.githubusercontent.com/120199775/207226738-f0c44748-f4da-4b6d-8c9f-bf7788e03034.png)
   
-↓ドウブツとニンゲンがぶつかると、ニンゲンがドウブツを食べます．ドウブツを食べることでニンゲンの体力は回復します．  
+↓ドウブツとニンゲンがぶつかると、ニンゲンがドウブツを食べる．ドウブツを食べることでニンゲンの体力は回復する．  
 ![image](https://user-images.githubusercontent.com/120199775/207064414-750e65e0-2afb-4a6d-8bd4-370c4d6e139c.png)
 ![image](https://user-images.githubusercontent.com/120199775/207224298-6c8654ed-e541-47fd-8834-67882d00f698.png)
 ![image](https://user-images.githubusercontent.com/120199775/207228330-1fa1bd85-fda2-4aca-a61b-af631138798d.png)
+  
+↓体力が一定数以上あり、木にぶつかると．木を家に変える．  
+![image](https://user-images.githubusercontent.com/120199775/207236761-e138970d-58d9-4898-88a4-c47bcda5a8a1.png) ![image](https://user-images.githubusercontent.com/120199775/207236808-1dcc6a9d-d752-4b62-a6b1-350045cefe21.png)
+
+↓家は一定時間おきにニンゲンを生む．  
+![image](https://user-images.githubusercontent.com/120199775/207244906-a4c89cab-4410-4f60-888c-f009ffdc1dba.png)  
+  
+↓家には耐久値があり、時間経過とともに減少していく．耐久値が0になると消滅する．  
+![image](https://user-images.githubusercontent.com/120199775/207245195-a2587a8a-bd90-4a5f-a6ea-aac1504fdac7.png) 
+![image](https://user-images.githubusercontent.com/120199775/207245671-c5f0da77-24b0-4b36-bf31-602fa0c24583.png)
+
+
+
 
 ## 0.2 ゲーム内パラメータ
 
