@@ -1,5 +1,13 @@
 # ゲーム仕様
 ## 0.1 ゲームルール
+### 0.1.1 ゲーム概要
+シリアスゲーム・シミュレーションゲーム  
+「環境問題の未来」に着目 → ニンゲンを発展させつつ自然環境を維持させる難しさを体験できるゲーム．  
+  
+＜ゲーム目的＞  
+あなたは一つの島の行く末を見守るカミサマになりました．
+
+### 0.1.2 ニンゲンの繁殖と、木の消費
 ↓ゲームの初期地形は、ニンゲンとドウブツと木のみが存在している．  
 ![image](https://user-images.githubusercontent.com/120199775/207062838-eb6e2bb8-d2e9-4eaa-81f0-53c879ea016c.png)  
   
@@ -22,8 +30,9 @@
 ↓家には耐久値があり、時間経過とともに減少していく．耐久値が0になると消滅する．  
 ![image](https://user-images.githubusercontent.com/120199775/207245195-a2587a8a-bd90-4a5f-a6ea-aac1504fdac7.png) 
 ![image](https://user-images.githubusercontent.com/120199775/207245671-c5f0da77-24b0-4b36-bf31-602fa0c24583.png)
-
-
+  
+↓家は周りに木を消費することで、耐久値を回復できる．  
+![image](https://user-images.githubusercontent.com/120199775/207249105-d1485edb-cdf6-4146-aa9a-ae2946b432be.png) ![image](https://user-images.githubusercontent.com/120199775/207249028-c610bc3b-64ad-4f4b-b172-18f8a44db451.png) ![image](https://user-images.githubusercontent.com/120199775/207249156-32a7d5f3-e399-4650-8331-b4fc595a4122.png)
 
 
 ## 0.2 ゲーム内パラメータ
