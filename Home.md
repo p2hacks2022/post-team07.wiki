@@ -131,7 +131,10 @@
 ![image](https://user-images.githubusercontent.com/120199775/207821520-36f600b8-386c-4668-8e56-60ba54c1723b.png)  
 **カード名**: 雷
 * ランダムなマス10個のユニットを消し、タイルを焼野原(burnt field)に変換する．
+
 ### 2.3.6 隕石
 ![image](https://user-images.githubusercontent.com/120199775/207817512-b9f57ef1-2dc7-4906-aa1d-978a502d4892.png)  
 **カード名**: 隕石
 * ランダムなマス25個のユニットを消し、タイルを焼野原(burnt field)に変換する．
+
+### 2.3.7 
