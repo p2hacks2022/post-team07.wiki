@@ -113,14 +113,17 @@
 * 【公開時】ユニットが存在しない草原(field)に1%の確率で木(tree)を出現させる．
 
 ### 2.3.2 農業の開始
+![image](https://user-images.githubusercontent.com/120199775/207856701-6f949713-e773-4207-b901-3cd2f20dfff5.png)  
 **カード名**: 農業の開始
 * 【永続】ニンゲン(human)が30%の確率で、家(house)の代わりに農場(farm)を生成するようになる．
 
 ### 2.3.3 突然変異
+![image](https://user-images.githubusercontent.com/120199775/207863998-bed69c0a-b822-4e7a-af59-a5d0345478d8.png)  
 **カード名**: 突然変異
 * 【永続】草原(field)が出現させるドウブツ(animal)の確率を0.5%から1%に上昇させる．
 
 ### 2.3.4 産業革命
+![image](https://user-images.githubusercontent.com/120199775/207867340-0196279b-dc5a-4d49-93ad-5a28d3a7003a.png)  
 **カード名**: 産業革命
 * 【永続】これから生成される農場(farm)を工場(factory)に変える．
 
