@@ -108,6 +108,7 @@
 ## 2.3 カード効果
 仕様できるカードの効果
 ### 2.3.1 恵みの雨
+![image](https://user-images.githubusercontent.com/120199775/207826397-7cae6fd8-f983-4f8c-811f-02bfc2cb765f.png)  
 **カード名**: 恵みの雨
 * 【公開時】ユニットが存在しない草原(field)に1%の確率で木(tree)を出現させる．
 
