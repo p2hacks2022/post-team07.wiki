@@ -124,5 +124,6 @@
 * 【永続】これから生成される農場(farm)を工場(factory)に変える．
 
 ### 2.3.5 隕石
+![image](https://user-images.githubusercontent.com/120199775/207817512-b9f57ef1-2dc7-4906-aa1d-978a502d4892.png)  
 **カード名**: 隕石
 * ランダムなマス25個をユニットを消し、タイルを焼野原(burnt field)に変換する．
