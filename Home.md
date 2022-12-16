@@ -130,18 +130,27 @@
 ### 2.3.5 雷
 ![image](https://user-images.githubusercontent.com/120199775/207821520-36f600b8-386c-4668-8e56-60ba54c1723b.png)  
 **カード名**: 雷
-* ランダムなマス10個のユニットを消し、タイルを焼野原(burnt field)に変換する．
+* 【公開時】ランダムなマス10個のユニットを消し、タイルを焼野原(burnt field)に変換する．
 
 ### 2.3.6 隕石
 ![image](https://user-images.githubusercontent.com/120199775/207817512-b9f57ef1-2dc7-4906-aa1d-978a502d4892.png)  
 **カード名**: 隕石
-* ランダムなマス25個のユニットを消し、タイルを焼野原(burnt field)に変換する．
+* 【公開時】ランダムなマス25個のユニットを消し、タイルを焼野原(burnt field)に変換する．
 
 ### 2.3.7 疫病
-![image](https://user-images.githubusercontent.com/120199775/208024358-0b731cf4-eef3-44e7-b2e0-35747c67eaa2.png)  
+![image](https://user-images.githubusercontent.com/120199775/208036879-88706380-82c4-43b0-99e5-6a9d0bf01290.png)  
 **カード名**: 疫病
-* マップにいるニンゲン(human)を各ユニット0.1%の確率で消去する．
+* 【公開時】マップにいるニンゲン(human)を各ユニット0.1%の確率で消去する．
 
-### 2.3.8 世界樹
+### 2.3.8 植物
 **世界樹**: 世界樹
-* 草原
+* 【公開時】マップ上に１つユニット世界樹(World tree)を生成する．
+
+### 2.3.9 太陽
+![image](https://user-images.githubusercontent.com/120199775/208048452-ae70597e-eddc-4e4a-a009-c5852181db40.png)  
+**カード名**: 太陽
+* 【公開時】ランダムな海タイル(sea)5つを焼野原(burnt field)に変える．
+
+### 2.3.10 豪雨
+**カード名**: 豪雨
+* 【公開時】焼野原(burnt field)をすべて草原(field)に変える．
