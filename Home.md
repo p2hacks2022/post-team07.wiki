@@ -97,6 +97,11 @@
 * 体力が10以下になり，家(house)の周り8タイルに木(tree)があると，木(tree)を1つ消し耐久値を5回復する．
 * ニンゲン(human)の体力減少が5秒に1ポイントから、7秒に1ポイントに変化する。
 
+### 2.3.6 世界樹(world tree)
+![image](https://user-images.githubusercontent.com/120199775/208137469-3e688b98-4cb1-4fc8-a970-393273a77f61.png)  
+**カード名**: 世界樹
+**数値**: 発生時の体力[ナシ], 体力上限[ナシ], 自然ポイント[5] 
+
 ### 2.3.5 工場(factory)
 ![image](https://user-images.githubusercontent.com/120199775/207791040-e84999b6-bc57-4a30-a756-b1d1b8194cd2.png)  
 **カード名**: 工場
@@ -142,7 +147,8 @@
 **カード名**: 疫病
 * 【公開時】マップにいるニンゲン(human)を各ユニット30%の確率で消去する．
 
-### 2.3.8 植物
+### 2.3.8 世界樹
+![image](https://user-images.githubusercontent.com/120199775/208128296-825624e3-9994-44f2-8434-733900925411.png)  
 **世界樹**: 世界樹
 * 【公開時】マップ上に１つユニット世界樹(World tree)を生成する．
 
@@ -152,5 +158,6 @@
 * 【公開時】ランダムな海タイル(sea)5つを焼野原(burnt field)に変える．
 
 ### 2.3.10 豪雨
+![image](https://user-images.githubusercontent.com/120199775/208120571-c4a644a8-02e4-4c3e-b643-ec5f70bb2862.png)  
 **カード名**: 豪雨
 * 【公開時】焼野原(burnt field)をすべて草原(field)に変える．
